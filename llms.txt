@@ -1,0 +1,41 @@
+# DevOps・GitHub・Splunk・Terraform資格クイズ
+
+> 「DevOps・GitHub・Splunk・Terraform資格クイズ」は、全900問を収録したブラウザで遊べる無料のクイズサイトです。会員登録やアプリのインストールは不要で、スマートフォン・パソコンのどちらからでもすぐに挑戦できます。GitHub Foundations、GitHub Actions、GitHub Advanced Security、Splunk Core Certified User、Splunk Enterprise Certified Admin、HashiCorp Terraform Associateの対策クイズ。各カテゴリ150問から50問ランダム出題。
+
+- 収録問題数: 900問
+- 形式: 選択式クイズ（ブラウザで動作・無料・登録不要）
+
+## ページ
+
+- [DevOps・GitHub・Splunk・Terraform資格クイズ](https://github-quiz.vercel.app/): GitHub Foundations、GitHub Actions、GitHub Advanced Security、Splunk Core Certified User、Splunk Enterprise Certified Admin、HashiCorp Terraform Associateの対策クイズ。各カテゴリ150問から50問ランダム出題。
+
+## 例題
+
+- Q. GitHub Actionsの設定ファイルを置く代表的な場所は？
+  - 選択肢: workflow.ymlだけをルート直下 / .github/workflows / .github/issues / actions/config
+  - 正解: .github/workflows
+- Q. 同じ処理を複数条件で実行する仕組みは？（演習40）
+  - 選択肢: wiki template / single runner / matrix strategy / tag protection
+  - 正解: matrix strategy
+- Q. ビルド成果物を保存・共有する機能は？（演習79）
+  - 選択肢: issue / branch protection / runner group / artifact
+  - 正解: artifact
+- Q. 機密値を保存して参照する仕組みは？（演習118）
+  - 選択肢: Secrets / Labels / Artifacts / Milestones
+  - 正解: Secrets
+- Q. プッシュ時に秘密情報混入を防ぐ機能は？
+  - 選択肢: branch rename / release draft / wiki lock / push protection
+  - 正解: push protection
+
+## よくある質問
+
+- 「DevOps・GitHub・Splunk・Terraform資格クイズ」は無料で使えますか？
+  - はい。すべての問題を無料で解けます。会員登録やアプリのインストールも必要ありません。
+- 問題は何問ありますか？
+  - 全900問を収録しています（6つの問題セット）。
+- スマートフォンでも解けますか？
+  - はい。スマートフォン・タブレット・パソコンのブラウザに対応しています。
+
+最終更新: 2026-12-05
+
+<!-- aio-generated -->
